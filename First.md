@@ -44,5 +44,3 @@ class LinqToTypeSample {
     }
 }
 ```
-
-![](http://i.giphy.com/l3vReLmFRdZELIPVm.gif)
